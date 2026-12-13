@@ -28,7 +28,7 @@ jobs:
 
       - name: Lint
         run: npm run lint
-   validate-client:
+  validate-client:
     runs-on: ubuntu-latest
     defaults:
       run:
